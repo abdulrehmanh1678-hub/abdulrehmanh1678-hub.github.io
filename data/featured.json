@@ -1,0 +1,54 @@
+{
+  "user": "abdulrehmanh1678-hub",
+  "featured": [
+    {
+      "name": "auditpitch",
+      "title": "AuditPitch",
+      "description": "Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.",
+      "language": "Python",
+      "tags": ["CLI", "web app", "freelancing", "PDF reports"],
+      "live": "https://abdulrehmanh1678-hub.github.io/auditpitch/",
+      "liveLabel": "Sample report"
+    },
+    {
+      "name": "sheetshop",
+      "title": "SheetShop",
+      "description": "Turns a product spreadsheet into a fast online shop with WhatsApp ordering, built for small businesses that don't want a subscription or a database.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "static site", "e-commerce", "Urdu support"],
+      "live": "https://abdulrehmanh1678-hub.github.io/sheetshop/",
+      "liveLabel": "Example shop"
+    },
+    {
+      "name": "vaultcheck",
+      "title": "VaultCheck",
+      "description": "A private password strength checker, breach checker and secure generator that runs entirely in the browser and scores passwords the way attackers guess them.",
+      "language": "JavaScript",
+      "tags": ["security", "k-anonymity", "accessible", "zero dependencies"],
+      "live": "https://abdulrehmanh1678-hub.github.io/vaultcheck/",
+      "liveLabel": "Try it live"
+    },
+    {
+      "name": "fastapi-starter",
+      "title": "FastAPI Starter",
+      "description": "A production-style REST API template with JWT auth, role-based access, a full CRUD resource, Alembic migrations, Docker and CI against SQLite and PostgreSQL.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "Docker", "99% coverage"]
+    },
+    {
+      "name": "netscope",
+      "title": "NetScope",
+      "description": "Port scanning, host discovery, DNS and traceroute in one command-line tool, written from scratch in pure Python with a hand-written DNS client.",
+      "language": "Python",
+      "tags": ["networking", "raw sockets", "CLI", "no dependencies"]
+    },
+    {
+      "name": "siltdb",
+      "title": "SiltDB",
+      "description": "A small, crash-safe key-value storage engine in Java 21, built on a log-structured merge tree with atomic batches, snapshot scans and checksummed data.",
+      "language": "Java",
+      "tags": ["databases", "LSM tree", "concurrency", "no dependencies"]
+    }
+  ],
+  "exclude": ["abdulrehmanh1678-hub.github.io", "abdulrehmanh1678-hub"]
+}

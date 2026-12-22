@@ -1,0 +1,84 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import {
+  escapeHtml, safeUrl, slug, mergeRepos, renderFeatured, renderOthers, replaceBetween, renderPage,
+} from "../scripts/update-projects.mjs";
+
+const repo = (name, extra = {}) => ({
+  name, private: false, fork: false, archived: false, html_url: `https://github.com/me/${name}`,
+  description: `${name} repo`, language: "Python", homepage: "", stargazers_count: 0,
+  pushed_at: "2026-01-01T00:00:00Z", ...extra,
+});
+
+const config = {
+  user: "me",
+  featured: [{ name: "alpha", title: "Alpha", description: "Curated text", tags: ["one"], live: "https://me.github.io/alpha/" }],
+  exclude: ["me.github.io"],
+};
+
+test("escapeHtml escapes markup", () => {
+  assert.equal(escapeHtml(`<a href="x">'&'</a>`), "&lt;a href=&quot;x&quot;&gt;&#39;&amp;&#39;&lt;/a&gt;");
+  assert.equal(escapeHtml(null), "");
+});
+
+test("safeUrl keeps only http and https links", () => {
+  assert.equal(safeUrl("https://example.com/a"), "https://example.com/a");
+  assert.equal(safeUrl("javascript:alert(1)"), "");
+  assert.equal(safeUrl("not a url"), "");
+});
+
+test("slug makes filter keys", () => {
+  assert.equal(slug("JavaScript"), "javascript");
+  assert.equal(slug("C++"), "cpp");
+  assert.equal(slug("Jupyter Notebook"), "jupyter-notebook");
+  assert.equal(slug(""), "other");
+});
+
+test("curated text wins and live data fills the rest", () => {
+  const data = mergeRepos(config, [repo("alpha", { stargazers_count: 5, language: "Java" })]);
+  const [alpha] = data.featured;
+  assert.equal(alpha.description, "Curated text");
+  assert.equal(alpha.language, "Java");
+  assert.equal(alpha.stars, 5);
+  assert.equal(alpha.live, "https://me.github.io/alpha/");
+});
+
+test("a featured repo missing from the API still renders", () => {
+  const data = mergeRepos(config, []);
+  assert.equal(data.featured[0].url, "https://github.com/me/alpha");
+});
+
+test("other repos skip forks, private, archived, featured and excluded ones, newest first", () => {
+  const data = mergeRepos(config, [
+    repo("alpha"), repo("forked", { fork: true }), repo("secret", { private: true }), repo("old", { archived: true }),
+    repo("me.github.io"), repo("older", { pushed_at: "2025-01-01T00:00:00Z" }), repo("newer", { pushed_at: "2026-06-01T00:00:00Z" }),
+  ]);
+  assert.deepEqual(data.others.map((r) => r.name), ["newer", "older"]);
+});
+
+test("rendered cards escape text and drop unsafe links", () => {
+  const html = renderFeatured([{ title: "<b>X</b>", description: "a & b", tags: ["<t>"], url: "https://github.com/me/x", live: "javascript:bad", language: "Python" }]);
+  assert.match(html, /&lt;b&gt;X&lt;\/b&gt;/);
+  assert.match(html, /a &amp; b/);
+  assert.doesNotMatch(html, /javascript:/);
+  assert.match(html, /data-lang="python"/);
+});
+
+test("an empty list of other repos shows a note", () => {
+  assert.match(renderOthers([]), /next refresh/);
+});
+
+test("replaceBetween swaps content and keeps markers", () => {
+  const out = replaceBetween("a <!-- x:start -->old<!-- x:end --> b", "x", "new");
+  assert.match(out, /<!-- x:start -->\nnew\n\s*<!-- x:end -->/);
+  assert.throws(() => replaceBetween("no markers", "x", "new"));
+});
+
+test("index.html renders the same twice in a row", async () => {
+  const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
+  const data = JSON.parse(await readFile(new URL("../data/projects.json", import.meta.url), "utf8"));
+  const once = renderPage(html, data);
+  assert.equal(renderPage(once, data), once);
+  assert.equal((once.match(/class="card"/g) || []).length, data.featured.length);
+});

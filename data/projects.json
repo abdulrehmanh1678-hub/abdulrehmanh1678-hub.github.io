@@ -1,0 +1,217 @@
+{
+  "user": "abdulrehmanh1678-hub",
+  "featured": [
+    {
+      "name": "auditpitch",
+      "title": "AuditPitch",
+      "description": "Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.",
+      "language": "Python",
+      "tags": [
+        "CLI",
+        "web app",
+        "freelancing",
+        "PDF reports"
+      ],
+      "url": "https://github.com/abdulrehmanh1678-hub/auditpitch",
+      "live": "https://abdulrehmanh1678-hub.github.io/auditpitch/",
+      "liveLabel": "Sample report",
+      "stars": 0,
+      "pushedAt": "2026-12-21T20:48:21Z"
+    },
+    {
+      "name": "sheetshop",
+      "title": "SheetShop",
+      "description": "Turns a product spreadsheet into a fast online shop with WhatsApp ordering, built for small businesses that don't want a subscription or a database.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "static site",
+        "e-commerce",
+        "Urdu support"
+      ],
+      "url": "https://github.com/abdulrehmanh1678-hub/sheetshop",
+      "live": "https://abdulrehmanh1678-hub.github.io/sheetshop/",
+      "liveLabel": "Example shop",
+      "stars": 0,
+      "pushedAt": "2026-12-21T21:11:17Z"
+    },
+    {
+      "name": "vaultcheck",
+      "title": "VaultCheck",
+      "description": "A private password strength checker, breach checker and secure generator that runs entirely in the browser and scores passwords the way attackers guess them.",
+      "language": "JavaScript",
+      "tags": [
+        "security",
+        "k-anonymity",
+        "accessible",
+        "zero dependencies"
+      ],
+      "url": "https://github.com/abdulrehmanh1678-hub/vaultcheck",
+      "live": "https://abdulrehmanh1678-hub.github.io/vaultcheck/",
+      "liveLabel": "Try it live",
+      "stars": 0,
+      "pushedAt": "2026-12-22T19:18:54Z"
+    },
+    {
+      "name": "fastapi-starter",
+      "title": "FastAPI Starter",
+      "description": "A production-style REST API template with JWT auth, role-based access, a full CRUD resource, Alembic migrations, Docker and CI against SQLite and PostgreSQL.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "SQLAlchemy",
+        "Docker",
+        "99% coverage"
+      ],
+      "url": "https://github.com/abdulrehmanh1678-hub/fastapi-starter",
+      "live": "",
+      "liveLabel": "Live demo",
+      "stars": 0,
+      "pushedAt": "2026-12-22T19:06:38Z"
+    },
+    {
+      "name": "netscope",
+      "title": "NetScope",
+      "description": "Port scanning, host discovery, DNS and traceroute in one command-line tool, written from scratch in pure Python with a hand-written DNS client.",
+      "language": "Python",
+      "tags": [
+        "networking",
+        "raw sockets",
+        "CLI",
+        "no dependencies"
+      ],
+      "url": "https://github.com/abdulrehmanh1678-hub/netscope",
+      "live": "",
+      "liveLabel": "Live demo",
+      "stars": 0,
+      "pushedAt": "2026-12-22T19:02:03Z"
+    },
+    {
+      "name": "siltdb",
+      "title": "SiltDB",
+      "description": "A small, crash-safe key-value storage engine in Java 21, built on a log-structured merge tree with atomic batches, snapshot scans and checksummed data.",
+      "language": "Java",
+      "tags": [
+        "databases",
+        "LSM tree",
+        "concurrency",
+        "no dependencies"
+      ],
+      "url": "https://github.com/abdulrehmanh1678-hub/siltdb",
+      "live": "",
+      "liveLabel": "Live demo",
+      "stars": 0,
+      "pushedAt": "2026-12-21T21:22:10Z"
+    }
+  ],
+  "others": [
+    {
+      "name": "fast-hackathon",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/fast-hackathon",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-10-18T11:05:25Z"
+    },
+    {
+      "name": "DSA-Lab05",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/DSA-Lab05",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-10-09T06:29:53Z"
+    },
+    {
+      "name": "DSA-Lab04",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/DSA-Lab04",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-10-04T08:56:35Z"
+    },
+    {
+      "name": "Lab03-DSA",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/Lab03-DSA",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-09-25T17:34:28Z"
+    },
+    {
+      "name": "aroxe-solutions",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/aroxe-solutions",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-09-19T07:02:21Z"
+    },
+    {
+      "name": "Lab02-DSA",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/Lab02-DSA",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-09-18T05:42:44Z"
+    },
+    {
+      "name": "ecommerce-react",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/ecommerce-react",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-09-14T08:35:44Z"
+    },
+    {
+      "name": "DSA-Labs",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/DSA-Labs",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-09-11T07:01:12Z"
+    },
+    {
+      "name": "AI-Lab01-Fractals",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/AI-Lab01-Fractals",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-09-10T10:40:04Z"
+    },
+    {
+      "name": "Amazon-Website",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/Amazon-Website",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-08-11T11:35:43Z"
+    },
+    {
+      "name": "Movie-Recommender-System",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/Movie-Recommender-System",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-08-11T07:47:04Z"
+    },
+    {
+      "name": "VULN-shield",
+      "description": "",
+      "language": "",
+      "url": "https://github.com/abdulrehmanh1678-hub/VULN-shield",
+      "live": "",
+      "stars": 0,
+      "pushedAt": "2026-06-27T19:04:22Z"
+    }
+  ]
+}
