@@ -108,7 +108,7 @@
     {
       "name": "fast-hackathon",
       "description": "",
-      "language": "",
+      "language": "TypeScript",
       "url": "https://github.com/abdulrehmanh1678-hub/fast-hackathon",
       "live": "",
       "stars": 0,
@@ -117,7 +117,7 @@
     {
       "name": "DSA-Lab05",
       "description": "",
-      "language": "",
+      "language": "C++",
       "url": "https://github.com/abdulrehmanh1678-hub/DSA-Lab05",
       "live": "",
       "stars": 0,
@@ -126,7 +126,7 @@
     {
       "name": "DSA-Lab04",
       "description": "",
-      "language": "",
+      "language": "C++",
       "url": "https://github.com/abdulrehmanh1678-hub/DSA-Lab04",
       "live": "",
       "stars": 0,
@@ -135,7 +135,7 @@
     {
       "name": "Lab03-DSA",
       "description": "",
-      "language": "",
+      "language": "C++",
       "url": "https://github.com/abdulrehmanh1678-hub/Lab03-DSA",
       "live": "",
       "stars": 0,
@@ -153,7 +153,7 @@
     {
       "name": "Lab02-DSA",
       "description": "",
-      "language": "",
+      "language": "C++",
       "url": "https://github.com/abdulrehmanh1678-hub/Lab02-DSA",
       "live": "",
       "stars": 0,
@@ -162,7 +162,7 @@
     {
       "name": "ecommerce-react",
       "description": "",
-      "language": "",
+      "language": "CSS",
       "url": "https://github.com/abdulrehmanh1678-hub/ecommerce-react",
       "live": "",
       "stars": 0,
@@ -171,7 +171,7 @@
     {
       "name": "DSA-Labs",
       "description": "",
-      "language": "",
+      "language": "C++",
       "url": "https://github.com/abdulrehmanh1678-hub/DSA-Labs",
       "live": "",
       "stars": 0,
@@ -180,7 +180,7 @@
     {
       "name": "AI-Lab01-Fractals",
       "description": "",
-      "language": "",
+      "language": "Python",
       "url": "https://github.com/abdulrehmanh1678-hub/AI-Lab01-Fractals",
       "live": "",
       "stars": 0,
@@ -189,7 +189,7 @@
     {
       "name": "Amazon-Website",
       "description": "",
-      "language": "",
+      "language": "HTML",
       "url": "https://github.com/abdulrehmanh1678-hub/Amazon-Website",
       "live": "",
       "stars": 0,
@@ -197,7 +197,7 @@
     },
     {
       "name": "Movie-Recommender-System",
-      "description": "",
+      "description": "Movie Recommender System",
       "language": "",
       "url": "https://github.com/abdulrehmanh1678-hub/Movie-Recommender-System",
       "live": "",
@@ -207,9 +207,9 @@
     {
       "name": "VULN-shield",
       "description": "",
-      "language": "",
+      "language": "JavaScript",
       "url": "https://github.com/abdulrehmanh1678-hub/VULN-shield",
-      "live": "",
+      "live": "https://vuln-shield.vercel.app",
       "stars": 0,
       "pushedAt": "2026-06-27T19:04:22Z"
     }
