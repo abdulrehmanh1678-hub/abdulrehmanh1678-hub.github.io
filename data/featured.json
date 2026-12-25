@@ -1,9 +1,17 @@
 {
   "user": "abdulrehmanh1678-hub",
+  "groups": [
+    { "id": "ai", "title": "AI and data" },
+    { "id": "business", "title": "Software for small businesses and schools" },
+    { "id": "everyday", "title": "Private tools for everyday work" },
+    { "id": "security", "title": "Security and networking" },
+    { "id": "systems", "title": "APIs, systems and developer tools" }
+  ],
   "featured": [
     {
       "name": "auditpitch",
       "title": "AuditPitch",
+      "group": "business",
       "description": "Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.",
       "language": "Python",
       "tags": ["CLI", "web app", "freelancing", "PDF reports"],
@@ -13,6 +21,7 @@
     {
       "name": "sheetshop",
       "title": "SheetShop",
+      "group": "business",
       "description": "Turns a product spreadsheet into a fast online shop with WhatsApp ordering, built for small businesses that don't want a subscription or a database.",
       "language": "JavaScript",
       "tags": ["Node.js", "static site", "e-commerce", "Urdu support"],
@@ -22,6 +31,7 @@
     {
       "name": "vaultcheck",
       "title": "VaultCheck",
+      "group": "security",
       "description": "A private password strength checker, breach checker and secure generator that runs entirely in the browser and scores passwords the way attackers guess them.",
       "language": "JavaScript",
       "tags": ["security", "k-anonymity", "accessible", "zero dependencies"],
@@ -31,6 +41,7 @@
     {
       "name": "fastapi-starter",
       "title": "FastAPI Starter",
+      "group": "systems",
       "description": "A production-style REST API template with JWT auth, role-based access, a full CRUD resource, Alembic migrations, Docker and CI against SQLite and PostgreSQL.",
       "language": "Python",
       "tags": ["FastAPI", "SQLAlchemy", "Docker", "99% coverage"]
@@ -38,6 +49,7 @@
     {
       "name": "netscope",
       "title": "NetScope",
+      "group": "security",
       "description": "Port scanning, host discovery, DNS and traceroute in one command-line tool, written from scratch in pure Python with a hand-written DNS client.",
       "language": "Python",
       "tags": ["networking", "raw sockets", "CLI", "no dependencies"]
@@ -45,6 +57,7 @@
     {
       "name": "siltdb",
       "title": "SiltDB",
+      "group": "systems",
       "description": "A small, crash-safe key-value storage engine in Java 21, built on a log-structured merge tree with atomic batches, snapshot scans and checksummed data.",
       "language": "Java",
       "tags": ["databases", "LSM tree", "concurrency", "no dependencies"]

@@ -13,7 +13,8 @@ const repo = (name, extra = {}) => ({
 
 const config = {
   user: "me",
-  featured: [{ name: "alpha", title: "Alpha", description: "Curated text", tags: ["one"], live: "https://me.github.io/alpha/" }],
+  groups: [{ id: "tools", title: "Tools & more" }, { id: "games", title: "Games" }],
+  featured: [{ name: "alpha", title: "Alpha", group: "tools", description: "Curated text", tags: ["one"], live: "https://me.github.io/alpha/" }],
   exclude: ["me.github.io"],
 };
 
@@ -58,11 +59,21 @@ test("other repos skip forks, private, archived, featured and excluded ones, new
 });
 
 test("rendered cards escape text and drop unsafe links", () => {
-  const html = renderFeatured([{ title: "<b>X</b>", description: "a & b", tags: ["<t>"], url: "https://github.com/me/x", live: "javascript:bad", language: "Python" }]);
+  const html = renderFeatured([{ group: "tools", title: "<b>X</b>", description: "a & b", tags: ["<t>"], url: "https://github.com/me/x", live: "javascript:bad", language: "Python" }], config.groups);
   assert.match(html, /&lt;b&gt;X&lt;\/b&gt;/);
   assert.match(html, /a &amp; b/);
   assert.doesNotMatch(html, /javascript:/);
   assert.match(html, /data-lang="python"/);
+});
+
+test("cards stand under their group's heading, and a group with no projects gets no heading", () => {
+  const html = renderFeatured(mergeRepos(config, []).featured, config.groups);
+  assert.match(html, /<h3 class="group-title" id="group-tools">Tools &amp; more<\/h3>\s*<div class="grid">\s*<article/);
+  assert.doesNotMatch(html, /Games/);
+});
+
+test("a project in a group that doesn't exist stops the build instead of vanishing", () => {
+  assert.throws(() => renderFeatured([{ name: "alpha", group: "typo" }], config.groups), /alpha \("typo"\)/);
 });
 
 test("an empty list of other repos shows a note", () => {

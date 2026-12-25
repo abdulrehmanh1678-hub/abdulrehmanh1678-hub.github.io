@@ -46,8 +46,9 @@ python3 -m http.server 8000      # then open http://localhost:8000
 
 ## Change the projects
 
-1. Edit `data/featured.json`. Each entry takes a repository `name`, a `title`, a one-line `description`,
-   a `language`, a few `tags`, and optionally a `live` link and its `liveLabel`. Order in the file is order on the page.
+1. Edit `data/featured.json`. Each entry takes a repository `name`, a `title`, the `group` it stands in, a one-line
+   `description`, a `language`, a few `tags`, and optionally a `live` link and its `liveLabel`. Order in the file is
+   order on the page. The groups and their headings are listed at the top of the file.
    Add a repository name to `exclude` to keep it off the "More on GitHub" list.
 2. Push. The **Refresh projects** workflow runs, pulls the latest data from the GitHub API and commits the
    updated `index.html` and `data/projects.json`.

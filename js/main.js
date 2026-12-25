@@ -30,6 +30,7 @@
   // Filters
   var buttons = Array.prototype.slice.call(document.querySelectorAll(".filter"));
   var items = Array.prototype.slice.call(document.querySelectorAll("#featured .card, #others li[data-lang]"));
+  var groups = Array.prototype.slice.call(document.querySelectorAll("#featured .group"));
   var empty = document.querySelector(".filter-empty");
   buttons.forEach(function (button) {
     button.addEventListener("click", function () {
@@ -41,6 +42,8 @@
         item.hidden = !show;
         if (show && item.classList.contains("card")) shownCards++;
       });
+      // A heading with nothing under it looks like a mistake.
+      groups.forEach(function (group) { group.hidden = !group.querySelector(".card:not([hidden])"); });
       if (empty) empty.hidden = shownCards > 0;
     });
   });

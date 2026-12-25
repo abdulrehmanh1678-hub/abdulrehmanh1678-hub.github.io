@@ -53,6 +53,7 @@ export function mergeRepos(config, repos) {
     return {
       name: f.name,
       title: f.title || f.name,
+      group: f.group || "",
       description: f.description || repo?.description || "",
       language: f.language || repo?.language || "",
       tags: f.tags || repo?.topics || [],
@@ -79,7 +80,7 @@ export function mergeRepos(config, repos) {
       pushedAt: r.pushed_at || null,
     }));
 
-  return { user, featured, others };
+  return { user, groups: config.groups || [], featured, others };
 }
 
 function languageBadge(language) {
@@ -92,13 +93,13 @@ function stars(count) {
   return `<span class="stars" title="GitHub stars"><span aria-hidden="true">★</span> ${Number(count)}</span>`;
 }
 
-export function renderFeatured(projects) {
+function renderCards(projects) {
   const cards = projects.map((p) => {
     const live = safeUrl(p.live);
     const tags = (p.tags || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
     return `      <article class="card" data-lang="${escapeHtml(slug(p.language))}">
         <header class="card-head">
-          <h3><a href="${escapeHtml(safeUrl(p.url))}">${escapeHtml(p.title)}</a></h3>${stars(p.stars)}
+          <h4><a href="${escapeHtml(safeUrl(p.url))}">${escapeHtml(p.title)}</a></h4>${stars(p.stars)}
         </header>
         <p>${escapeHtml(p.description)}</p>
         <ul class="tags" aria-label="Topics">${tags}</ul>
@@ -115,6 +116,25 @@ export function renderFeatured(projects) {
       </article>`;
   });
   return cards.join("\n");
+}
+
+/** Cards under a heading for each group. A project whose group isn't listed would vanish, so that is an error. */
+export function renderFeatured(projects, groups = []) {
+  const known = new Set(groups.map((g) => g.id));
+  const lost = projects.filter((p) => !known.has(p.group));
+  if (lost.length) throw new Error(`No such group for ${lost.map((p) => `${p.name} ("${p.group}")`).join(", ")}`);
+  return groups
+    .map((group) => ({ ...group, projects: projects.filter((p) => p.group === group.id) }))
+    .filter((group) => group.projects.length)
+    .map(
+      (group) => `      <section class="group" aria-labelledby="group-${escapeHtml(group.id)}">
+      <h3 class="group-title" id="group-${escapeHtml(group.id)}">${escapeHtml(group.title)}</h3>
+      <div class="grid">
+${renderCards(group.projects)}
+      </div>
+      </section>`,
+    )
+    .join("\n");
 }
 
 export function renderOthers(projects) {
@@ -140,7 +160,7 @@ export function replaceBetween(html, name, content) {
 }
 
 export function renderPage(html, data) {
-  let out = replaceBetween(html, "featured", renderFeatured(data.featured));
+  let out = replaceBetween(html, "featured", renderFeatured(data.featured, data.groups));
   out = replaceBetween(out, "others", renderOthers(data.others));
   return out;
 }
