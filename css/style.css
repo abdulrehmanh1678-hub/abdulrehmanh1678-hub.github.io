@@ -159,6 +159,7 @@ p { margin: 0 0 1em; }
 .lang-python .lang-dot { background: #3572a5; }
 .lang-javascript .lang-dot { background: #f1e05a; }
 .lang-typescript .lang-dot { background: #3178c6; }
+.lang-go .lang-dot { background: #00add8; }
 .lang-java .lang-dot { background: #b07219; }
 .lang-html .lang-dot { background: #e34c26; }
 .lang-css .lang-dot { background: #563d7c; }

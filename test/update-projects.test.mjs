@@ -93,3 +93,13 @@ test("index.html renders the same twice in a row", async () => {
   assert.equal(renderPage(once, data), once);
   assert.equal((once.match(/class="card"/g) || []).length, data.featured.length);
 });
+
+test("every featured project sits in a listed group and can be found with a filter", async () => {
+  const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
+  const { groups, featured } = JSON.parse(await readFile(new URL("../data/featured.json", import.meta.url), "utf8"));
+  const filters = [...html.matchAll(/data-filter="([^"]+)"/g)].map((m) => m[1]);
+  for (const project of featured) {
+    assert.ok(groups.some((g) => g.id === project.group), `${project.name}: group ${project.group}`);
+    assert.ok(filters.includes(slug(project.language)), `${project.name}: no filter for ${project.language}`);
+  }
+});

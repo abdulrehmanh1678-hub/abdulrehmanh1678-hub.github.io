@@ -9,14 +9,72 @@
   ],
   "featured": [
     {
-      "name": "auditpitch",
-      "title": "AuditPitch",
-      "group": "business",
-      "description": "Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.",
+      "name": "glassbox",
+      "title": "Glassbox",
+      "group": "ai",
+      "description": "A language model application that shows every step: search, prompts, an agent's tool calls, checks and timings. It runs free on your own computer, and the retrieval, the agent loop and a small transformer are written from scratch.",
       "language": "Python",
-      "tags": ["CLI", "web app", "freelancing", "PDF reports"],
-      "live": "https://abdulrehmanh1678-hub.github.io/auditpitch/",
-      "liveLabel": "Sample report"
+      "tags": ["RAG", "agents", "evaluation", "Ollama"],
+      "live": "https://abdulrehmanh1678-hub.github.io/glassbox/",
+      "liveLabel": "Recorded demo"
+    },
+    {
+      "name": "docwise",
+      "title": "Docwise",
+      "group": "ai",
+      "description": "A chatbot that answers from a business's own documents, quotes the passage it used with a link to it, and says so when it doesn't know.",
+      "language": "Python",
+      "tags": ["retrieval", "FastAPI", "embeddable widget", "no API key needed"]
+    },
+    {
+      "name": "demandcast",
+      "title": "Demandcast",
+      "group": "ai",
+      "description": "Forecasts a shop's coming weeks from its past orders, with a likely range. It tests every method on the shop's own past first and says how far off they were.",
+      "language": "Python",
+      "tags": ["forecasting", "backtesting", "scikit-learn", "report for the owner"]
+    },
+    {
+      "name": "chartdrop",
+      "title": "ChartDrop",
+      "group": "ai",
+      "description": "Drop in a messy CSV and get clean data, a profile of every column and charts you can hand to a client. The file never leaves the browser tab.",
+      "language": "TypeScript",
+      "tags": ["React", "data cleaning", "charts", "private"],
+      "live": "https://abdulrehmanh1678-hub.github.io/chartdrop/",
+      "liveLabel": "Try it live"
+    },
+    {
+      "name": "stockpilot",
+      "title": "StockPilot",
+      "group": "business",
+      "description": "Stock, purchasing and a till for small shops in one web app, built so that two people can't sell the last item twice.",
+      "language": "Python",
+      "tags": ["Django", "PostgreSQL", "point of sale", "reports"]
+    },
+    {
+      "name": "slotwise",
+      "title": "Slotwise",
+      "group": "business",
+      "description": "Appointment booking for salons, tutors and clinics, on their own server. The database itself makes a double booking impossible.",
+      "language": "TypeScript",
+      "tags": ["React", "Fastify", "time zones", "calendar files"]
+    },
+    {
+      "name": "orderbot",
+      "title": "OrderBot",
+      "group": "business",
+      "description": "A Telegram bot that takes pickup and delivery orders for a small food business, with the owner's side in the same chat app.",
+      "language": "Python",
+      "tags": ["Telegram", "SQLite", "ordering", "no online payment"]
+    },
+    {
+      "name": "examhall",
+      "title": "ExamHall",
+      "group": "business",
+      "description": "Timed online exams for schools and tutoring centres. The server owns the clock, answers survive a lost connection, and teachers mark without seeing names.",
+      "language": "Python",
+      "tags": ["Django", "question banks", "automatic marking", "survives going offline"]
     },
     {
       "name": "sheetshop",
@@ -29,6 +87,52 @@
       "liveLabel": "Example shop"
     },
     {
+      "name": "auditpitch",
+      "title": "AuditPitch",
+      "group": "business",
+      "description": "Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.",
+      "language": "Python",
+      "tags": ["CLI", "web app", "freelancing", "PDF reports"],
+      "live": "https://abdulrehmanh1678-hub.github.io/auditpitch/",
+      "liveLabel": "Sample report"
+    },
+    {
+      "name": "sitecheckup",
+      "title": "Sitecheckup",
+      "group": "business",
+      "description": "Crawls a website and writes a report its owner can act on, from broken links and search basics to accessibility and security. One small program, nothing to install beside it.",
+      "language": "Go",
+      "tags": ["crawler", "SEO", "accessibility", "client reports"]
+    },
+    {
+      "name": "resumeforge",
+      "title": "ResumeForge",
+      "group": "everyday",
+      "description": "A resume builder that runs in the browser: write, check the text against a job ad, and download a PDF that applicant tracking systems can read. Nothing is uploaded.",
+      "language": "JavaScript",
+      "tags": ["PDF", "ATS check", "no sign-up", "private"],
+      "live": "https://abdulrehmanh1678-hub.github.io/resumeforge/",
+      "liveLabel": "Try it live"
+    },
+    {
+      "name": "invoiceflow",
+      "title": "InvoiceFlow",
+      "group": "everyday",
+      "description": "Invoices for freelancers in any currency, saved as clean PDFs. No account and no server: the invoices stay in your browser.",
+      "language": "JavaScript",
+      "tags": ["PDF", "freelancing", "no sign-up", "private"],
+      "live": "https://abdulrehmanh1678-hub.github.io/invoiceflow/",
+      "liveLabel": "Try it live"
+    },
+    {
+      "name": "jobtrail",
+      "title": "JobTrail",
+      "group": "everyday",
+      "description": "A Chrome extension that saves a job post in one click and follows each application from saved to offer.",
+      "language": "TypeScript",
+      "tags": ["Chrome extension", "React", "schema.org", "private"]
+    },
+    {
       "name": "vaultcheck",
       "title": "VaultCheck",
       "group": "security",
@@ -39,12 +143,22 @@
       "liveLabel": "Try it live"
     },
     {
-      "name": "fastapi-starter",
-      "title": "FastAPI Starter",
-      "group": "systems",
-      "description": "A production-style REST API template with JWT auth, role-based access, a full CRUD resource, Alembic migrations, Docker and CI against SQLite and PostgreSQL.",
+      "name": "loghound",
+      "title": "Loghound",
+      "group": "security",
+      "description": "Reads server logs and says who is attacking: brute-force logins, scans, injection attempts and accounts that were broken into.",
       "language": "Python",
-      "tags": ["FastAPI", "SQLAlchemy", "Docker", "99% coverage"]
+      "tags": ["log analysis", "detection", "CLI", "no dependencies"]
+    },
+    {
+      "name": "cipherlab",
+      "title": "CipherLab",
+      "group": "security",
+      "description": "Step through eleven topics from the Caesar cipher to AES, RSA and SHA-256, see every value on the way, then break the ones that can be broken.",
+      "language": "TypeScript",
+      "tags": ["cryptography", "interactive", "teaching", "AES and RSA"],
+      "live": "https://abdulrehmanh1678-hub.github.io/cipherlab/",
+      "liveLabel": "Try it live"
     },
     {
       "name": "netscope",
@@ -55,12 +169,64 @@
       "tags": ["networking", "raw sockets", "CLI", "no dependencies"]
     },
     {
+      "name": "subnetlab",
+      "title": "SubnetLab",
+      "group": "security",
+      "description": "An IPv4 and IPv6 lab in the browser: subnet calculator, VLSM planner, route summaries, and practice drills that show the working.",
+      "language": "JavaScript",
+      "tags": ["networking", "IPv6", "VLSM", "practice drills"],
+      "live": "https://abdulrehmanh1678-hub.github.io/subnetlab/",
+      "liveLabel": "Try it live"
+    },
+    {
       "name": "siltdb",
       "title": "SiltDB",
       "group": "systems",
       "description": "A small, crash-safe key-value storage engine in Java 21, built on a log-structured merge tree with atomic batches, snapshot scans and checksummed data.",
       "language": "Java",
       "tags": ["databases", "LSM tree", "concurrency", "no dependencies"]
+    },
+    {
+      "name": "fastapi-starter",
+      "title": "FastAPI Starter",
+      "group": "systems",
+      "description": "A production-style REST API template with JWT auth, role-based access, a full CRUD resource, Alembic migrations, Docker and CI against SQLite and PostgreSQL.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "Docker", "99% coverage"]
+    },
+    {
+      "name": "scrapekit",
+      "title": "Scrapekit",
+      "group": "systems",
+      "description": "Describe the data you want from a website in a short YAML file, run one command, and get a clean CSV, JSON or SQLite file. It respects robots.txt and waits between requests.",
+      "language": "Python",
+      "tags": ["scraping", "YAML", "CLI", "SQLite"]
+    },
+    {
+      "name": "linkpulse",
+      "title": "LinkPulse",
+      "group": "systems",
+      "description": "A self-hosted URL shortener with QR codes and click analytics that never store a visitor's IP address.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "analytics", "API keys"]
+    },
+    {
+      "name": "pulsechat",
+      "title": "PulseChat",
+      "group": "systems",
+      "description": "Real-time chat over WebSockets with rooms, presence and history, plus the rate limits and origin checks that a public chat needs.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "WebSockets", "security headers", "no framework"]
+    },
+    {
+      "name": "dsa-visualizer",
+      "title": "DSA Visualizer",
+      "group": "systems",
+      "description": "Play sorting, search trees and graph search step by step, forwards and backwards, with the matching line of pseudocode lit up.",
+      "language": "JavaScript",
+      "tags": ["algorithms", "interactive", "teaching", "no dependencies"],
+      "live": "https://abdulrehmanh1678-hub.github.io/dsa-visualizer/",
+      "liveLabel": "Try it live"
     }
   ],
   "exclude": ["abdulrehmanh1678-hub.github.io", "abdulrehmanh1678-hub"]

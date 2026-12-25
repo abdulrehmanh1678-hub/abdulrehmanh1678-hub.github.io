@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://avatars.githubusercontent.com; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <title>abdulrehmanh1678-hub · Developer portfolio</title>
-  <meta name="description" content="Portfolio of abdulrehmanh1678-hub, a BSCS student and developer building security tools, backend APIs, storage engines and software for small businesses.">
+  <meta name="description" content="Portfolio of abdulrehmanh1678-hub, a BSCS student and developer building AI applications, security tools, backend APIs, storage engines and software for small businesses.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="abdulrehmanh1678-hub · Developer portfolio">
-  <meta property="og:description" content="Security tools, backend APIs, storage engines and software for small businesses.">
+  <meta property="og:description" content="AI applications, security tools, backend APIs, storage engines and software for small businesses.">
   <meta property="og:url" content="https://abdulrehmanh1678-hub.github.io/">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/239220053?v=4">
   <link rel="canonical" href="https://abdulrehmanh1678-hub.github.io/">
@@ -44,8 +44,8 @@
       <img class="avatar" src="https://avatars.githubusercontent.com/u/239220053?v=4&amp;s=192" width="96" height="96" alt="GitHub avatar of abdulrehmanh1678-hub">
       <p class="eyebrow">BSCS student · Software developer</p>
       <h1>I build software that solves real problems, and I ship it with tests.</h1>
-      <p class="lead">Security tools, backend APIs, a storage engine and small-business software, all open source,
-        documented and checked by continuous integration on every push.</p>
+      <p class="lead">AI applications, security tools, backend APIs, a storage engine and small-business software, all open
+        source, documented and checked by continuous integration on every push.</p>
       <div class="cta">
         <a class="button primary" href="#projects">See my projects</a>
         <a class="button" href="https://github.com/abdulrehmanh1678-hub">GitHub profile</a>
@@ -69,11 +69,15 @@
       <div class="skills">
         <div class="skill-group">
           <h3>Languages</h3>
-          <ul class="chips"><li>Python</li><li>Java</li><li>JavaScript</li><li>C++</li><li>SQL</li><li>HTML &amp; CSS</li></ul>
+          <ul class="chips"><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>Go</li><li>C++</li><li>SQL</li><li>HTML &amp; CSS</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>AI &amp; data</h3>
+          <ul class="chips"><li>Retrieval (RAG)</li><li>LLM agents</li><li>Evaluation</li><li>Ollama</li><li>Forecasting</li><li>scikit-learn</li></ul>
         </div>
         <div class="skill-group">
           <h3>Backend &amp; web</h3>
-          <ul class="chips"><li>FastAPI</li><li>SQLAlchemy &amp; Alembic</li><li>REST APIs</li><li>JWT auth</li><li>Node.js</li><li>React</li></ul>
+          <ul class="chips"><li>FastAPI</li><li>Django</li><li>SQLAlchemy &amp; Alembic</li><li>REST APIs</li><li>JWT auth</li><li>Node.js</li><li>React</li></ul>
         </div>
         <div class="skill-group">
           <h3>Systems &amp; security</h3>
@@ -115,6 +119,8 @@
           <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="filter" data-filter="python" aria-pressed="false">Python</button>
           <button type="button" class="filter" data-filter="javascript" aria-pressed="false">JavaScript</button>
+          <button type="button" class="filter" data-filter="typescript" aria-pressed="false">TypeScript</button>
+          <button type="button" class="filter" data-filter="go" aria-pressed="false">Go</button>
           <button type="button" class="filter" data-filter="java" aria-pressed="false">Java</button>
           <button type="button" class="filter" data-filter="cpp" aria-pressed="false">C++</button>
         </div>
@@ -122,20 +128,117 @@
 
       <div id="featured">
       <!-- featured:start -->
+      <section class="group" aria-labelledby="group-ai">
+      <h3 class="group-title" id="group-ai">AI and data</h3>
+      <div class="grid">
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/glassbox">Glassbox</a></h4>
+        </header>
+        <p>A language model application that shows every step: search, prompts, an agent&#39;s tool calls, checks and timings. It runs free on your own computer, and the retrieval, the agent loop and a small transformer are written from scratch.</p>
+        <ul class="tags" aria-label="Topics"><li>RAG</li><li>agents</li><li>evaluation</li><li>Ollama</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/glassbox" aria-label="Glassbox source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/glassbox/" aria-label="Glassbox: Recorded demo">Recorded demo</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/docwise">Docwise</a></h4>
+        </header>
+        <p>A chatbot that answers from a business&#39;s own documents, quotes the passage it used with a link to it, and says so when it doesn&#39;t know.</p>
+        <ul class="tags" aria-label="Topics"><li>retrieval</li><li>FastAPI</li><li>embeddable widget</li><li>no API key needed</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/docwise" aria-label="Docwise source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/demandcast">Demandcast</a></h4>
+        </header>
+        <p>Forecasts a shop&#39;s coming weeks from its past orders, with a likely range. It tests every method on the shop&#39;s own past first and says how far off they were.</p>
+        <ul class="tags" aria-label="Topics"><li>forecasting</li><li>backtesting</li><li>scikit-learn</li><li>report for the owner</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/demandcast" aria-label="Demandcast source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="typescript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/chartdrop">ChartDrop</a></h4>
+        </header>
+        <p>Drop in a messy CSV and get clean data, a profile of every column and charts you can hand to a client. The file never leaves the browser tab.</p>
+        <ul class="tags" aria-label="Topics"><li>React</li><li>data cleaning</li><li>charts</li><li>private</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-typescript"><span class="lang-dot" aria-hidden="true"></span>TypeScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/chartdrop" aria-label="ChartDrop source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/chartdrop/" aria-label="ChartDrop: Try it live">Try it live</a>
+          </span>
+        </footer>
+      </article>
+      </div>
+      </section>
       <section class="group" aria-labelledby="group-business">
       <h3 class="group-title" id="group-business">Software for small businesses and schools</h3>
       <div class="grid">
       <article class="card" data-lang="python">
         <header class="card-head">
-          <h4><a href="https://github.com/abdulrehmanh1678-hub/auditpitch">AuditPitch</a></h4>
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/stockpilot">StockPilot</a></h4>
         </header>
-        <p>Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.</p>
-        <ul class="tags" aria-label="Topics"><li>CLI</li><li>web app</li><li>freelancing</li><li>PDF reports</li></ul>
+        <p>Stock, purchasing and a till for small shops in one web app, built so that two people can&#39;t sell the last item twice.</p>
+        <ul class="tags" aria-label="Topics"><li>Django</li><li>PostgreSQL</li><li>point of sale</li><li>reports</li></ul>
         <footer class="card-foot">
           <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
           <span class="links">
-            <a href="https://github.com/abdulrehmanh1678-hub/auditpitch" aria-label="AuditPitch source code on GitHub">Code</a>
-            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/auditpitch/" aria-label="AuditPitch: Sample report">Sample report</a>
+            <a href="https://github.com/abdulrehmanh1678-hub/stockpilot" aria-label="StockPilot source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="typescript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/slotwise">Slotwise</a></h4>
+        </header>
+        <p>Appointment booking for salons, tutors and clinics, on their own server. The database itself makes a double booking impossible.</p>
+        <ul class="tags" aria-label="Topics"><li>React</li><li>Fastify</li><li>time zones</li><li>calendar files</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-typescript"><span class="lang-dot" aria-hidden="true"></span>TypeScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/slotwise" aria-label="Slotwise source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/orderbot">OrderBot</a></h4>
+        </header>
+        <p>A Telegram bot that takes pickup and delivery orders for a small food business, with the owner&#39;s side in the same chat app.</p>
+        <ul class="tags" aria-label="Topics"><li>Telegram</li><li>SQLite</li><li>ordering</li><li>no online payment</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/orderbot" aria-label="OrderBot source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/examhall">ExamHall</a></h4>
+        </header>
+        <p>Timed online exams for schools and tutoring centres. The server owns the clock, answers survive a lost connection, and teachers mark without seeing names.</p>
+        <ul class="tags" aria-label="Topics"><li>Django</li><li>question banks</li><li>automatic marking</li><li>survives going offline</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/examhall" aria-label="ExamHall source code on GitHub">Code</a>
           </span>
         </footer>
       </article>
@@ -150,6 +253,79 @@
           <span class="links">
             <a href="https://github.com/abdulrehmanh1678-hub/sheetshop" aria-label="SheetShop source code on GitHub">Code</a>
             <a class="primary" href="https://abdulrehmanh1678-hub.github.io/sheetshop/" aria-label="SheetShop: Example shop">Example shop</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/auditpitch">AuditPitch</a></h4>
+        </header>
+        <p>Turns any business website into a client-ready audit report, a priced quote and a pitch email, and ranks a list of leads by who to contact first.</p>
+        <ul class="tags" aria-label="Topics"><li>CLI</li><li>web app</li><li>freelancing</li><li>PDF reports</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/auditpitch" aria-label="AuditPitch source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/auditpitch/" aria-label="AuditPitch: Sample report">Sample report</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="go">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/sitecheckup">Sitecheckup</a></h4>
+        </header>
+        <p>Crawls a website and writes a report its owner can act on, from broken links and search basics to accessibility and security. One small program, nothing to install beside it.</p>
+        <ul class="tags" aria-label="Topics"><li>crawler</li><li>SEO</li><li>accessibility</li><li>client reports</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-go"><span class="lang-dot" aria-hidden="true"></span>Go</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/sitecheckup" aria-label="Sitecheckup source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      </div>
+      </section>
+      <section class="group" aria-labelledby="group-everyday">
+      <h3 class="group-title" id="group-everyday">Private tools for everyday work</h3>
+      <div class="grid">
+      <article class="card" data-lang="javascript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/resumeforge">ResumeForge</a></h4>
+        </header>
+        <p>A resume builder that runs in the browser: write, check the text against a job ad, and download a PDF that applicant tracking systems can read. Nothing is uploaded.</p>
+        <ul class="tags" aria-label="Topics"><li>PDF</li><li>ATS check</li><li>no sign-up</li><li>private</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-javascript"><span class="lang-dot" aria-hidden="true"></span>JavaScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/resumeforge" aria-label="ResumeForge source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/resumeforge/" aria-label="ResumeForge: Try it live">Try it live</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="javascript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/invoiceflow">InvoiceFlow</a></h4>
+        </header>
+        <p>Invoices for freelancers in any currency, saved as clean PDFs. No account and no server: the invoices stay in your browser.</p>
+        <ul class="tags" aria-label="Topics"><li>PDF</li><li>freelancing</li><li>no sign-up</li><li>private</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-javascript"><span class="lang-dot" aria-hidden="true"></span>JavaScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/invoiceflow" aria-label="InvoiceFlow source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/invoiceflow/" aria-label="InvoiceFlow: Try it live">Try it live</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="typescript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/jobtrail">JobTrail</a></h4>
+        </header>
+        <p>A Chrome extension that saves a job post in one click and follows each application from saved to offer.</p>
+        <ul class="tags" aria-label="Topics"><li>Chrome extension</li><li>React</li><li>schema.org</li><li>private</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-typescript"><span class="lang-dot" aria-hidden="true"></span>TypeScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/jobtrail" aria-label="JobTrail source code on GitHub">Code</a>
           </span>
         </footer>
       </article>
@@ -174,6 +350,33 @@
       </article>
       <article class="card" data-lang="python">
         <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/loghound">Loghound</a></h4>
+        </header>
+        <p>Reads server logs and says who is attacking: brute-force logins, scans, injection attempts and accounts that were broken into.</p>
+        <ul class="tags" aria-label="Topics"><li>log analysis</li><li>detection</li><li>CLI</li><li>no dependencies</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/loghound" aria-label="Loghound source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="typescript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/cipherlab">CipherLab</a></h4>
+        </header>
+        <p>Step through eleven topics from the Caesar cipher to AES, RSA and SHA-256, see every value on the way, then break the ones that can be broken.</p>
+        <ul class="tags" aria-label="Topics"><li>cryptography</li><li>interactive</li><li>teaching</li><li>AES and RSA</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-typescript"><span class="lang-dot" aria-hidden="true"></span>TypeScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/cipherlab" aria-label="CipherLab source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/cipherlab/" aria-label="CipherLab: Try it live">Try it live</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
           <h4><a href="https://github.com/abdulrehmanh1678-hub/netscope">NetScope</a></h4>
         </header>
         <p>Port scanning, host discovery, DNS and traceroute in one command-line tool, written from scratch in pure Python with a hand-written DNS client.</p>
@@ -185,11 +388,38 @@
           </span>
         </footer>
       </article>
+      <article class="card" data-lang="javascript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/subnetlab">SubnetLab</a></h4>
+        </header>
+        <p>An IPv4 and IPv6 lab in the browser: subnet calculator, VLSM planner, route summaries, and practice drills that show the working.</p>
+        <ul class="tags" aria-label="Topics"><li>networking</li><li>IPv6</li><li>VLSM</li><li>practice drills</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-javascript"><span class="lang-dot" aria-hidden="true"></span>JavaScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/subnetlab" aria-label="SubnetLab source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/subnetlab/" aria-label="SubnetLab: Try it live">Try it live</a>
+          </span>
+        </footer>
+      </article>
       </div>
       </section>
       <section class="group" aria-labelledby="group-systems">
       <h3 class="group-title" id="group-systems">APIs, systems and developer tools</h3>
       <div class="grid">
+      <article class="card" data-lang="java">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/siltdb">SiltDB</a></h4>
+        </header>
+        <p>A small, crash-safe key-value storage engine in Java 21, built on a log-structured merge tree with atomic batches, snapshot scans and checksummed data.</p>
+        <ul class="tags" aria-label="Topics"><li>databases</li><li>LSM tree</li><li>concurrency</li><li>no dependencies</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-java"><span class="lang-dot" aria-hidden="true"></span>Java</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/siltdb" aria-label="SiltDB source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
       <article class="card" data-lang="python">
         <header class="card-head">
           <h4><a href="https://github.com/abdulrehmanh1678-hub/fastapi-starter">FastAPI Starter</a></h4>
@@ -203,16 +433,56 @@
           </span>
         </footer>
       </article>
-      <article class="card" data-lang="java">
+      <article class="card" data-lang="python">
         <header class="card-head">
-          <h4><a href="https://github.com/abdulrehmanh1678-hub/siltdb">SiltDB</a></h4>
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/scrapekit">Scrapekit</a></h4>
         </header>
-        <p>A small, crash-safe key-value storage engine in Java 21, built on a log-structured merge tree with atomic batches, snapshot scans and checksummed data.</p>
-        <ul class="tags" aria-label="Topics"><li>databases</li><li>LSM tree</li><li>concurrency</li><li>no dependencies</li></ul>
+        <p>Describe the data you want from a website in a short YAML file, run one command, and get a clean CSV, JSON or SQLite file. It respects robots.txt and waits between requests.</p>
+        <ul class="tags" aria-label="Topics"><li>scraping</li><li>YAML</li><li>CLI</li><li>SQLite</li></ul>
         <footer class="card-foot">
-          <span class="lang lang-java"><span class="lang-dot" aria-hidden="true"></span>Java</span>
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
           <span class="links">
-            <a href="https://github.com/abdulrehmanh1678-hub/siltdb" aria-label="SiltDB source code on GitHub">Code</a>
+            <a href="https://github.com/abdulrehmanh1678-hub/scrapekit" aria-label="Scrapekit source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="python">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/linkpulse">LinkPulse</a></h4>
+        </header>
+        <p>A self-hosted URL shortener with QR codes and click analytics that never store a visitor&#39;s IP address.</p>
+        <ul class="tags" aria-label="Topics"><li>FastAPI</li><li>SQLAlchemy</li><li>analytics</li><li>API keys</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-python"><span class="lang-dot" aria-hidden="true"></span>Python</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/linkpulse" aria-label="LinkPulse source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="javascript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/pulsechat">PulseChat</a></h4>
+        </header>
+        <p>Real-time chat over WebSockets with rooms, presence and history, plus the rate limits and origin checks that a public chat needs.</p>
+        <ul class="tags" aria-label="Topics"><li>Node.js</li><li>WebSockets</li><li>security headers</li><li>no framework</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-javascript"><span class="lang-dot" aria-hidden="true"></span>JavaScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/pulsechat" aria-label="PulseChat source code on GitHub">Code</a>
+          </span>
+        </footer>
+      </article>
+      <article class="card" data-lang="javascript">
+        <header class="card-head">
+          <h4><a href="https://github.com/abdulrehmanh1678-hub/dsa-visualizer">DSA Visualizer</a></h4>
+        </header>
+        <p>Play sorting, search trees and graph search step by step, forwards and backwards, with the matching line of pseudocode lit up.</p>
+        <ul class="tags" aria-label="Topics"><li>algorithms</li><li>interactive</li><li>teaching</li><li>no dependencies</li></ul>
+        <footer class="card-foot">
+          <span class="lang lang-javascript"><span class="lang-dot" aria-hidden="true"></span>JavaScript</span>
+          <span class="links">
+            <a href="https://github.com/abdulrehmanh1678-hub/dsa-visualizer" aria-label="DSA Visualizer source code on GitHub">Code</a>
+            <a class="primary" href="https://abdulrehmanh1678-hub.github.io/dsa-visualizer/" aria-label="DSA Visualizer: Try it live">Try it live</a>
           </span>
         </footer>
       </article>

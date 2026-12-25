@@ -18,7 +18,7 @@ no build step and nothing to install. The project list keeps itself up to date f
   keyboard-friendly filters and reduced-motion support.
 - **Self-updating project list.** A GitHub Action refreshes stars, languages and the "More on GitHub" list
   every week.
-- **Filter by language.** Show only Python, JavaScript or Java projects.
+- **Filter by language.** Show only Python, JavaScript, TypeScript, Go or Java projects.
 - **Locked down.** A Content Security Policy allows scripts and styles only from this site.
 
 ## Project structure
